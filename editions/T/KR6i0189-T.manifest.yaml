@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6i0189/T/v1
+canonical_location: https://kanripo.org/bkk/KR6i0189/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說龍施女經
+  identifiers:
+    krp: KR6i0189
+    cbeta: T14n0557
+    cbeta_old_id: T14n0557
+    authorityid: CA0002112
+    json_key: T0557
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T14/T14n0557.xml
+    old_id: T14n0557
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0189_000-T.yaml, hash: 'sha256:ace885215b9f324321bca5abfff355e31775fa829c38520d750631fa184d0425'}
+  - {seq: 1, filename: KR6i0189_001-T.yaml, hash: 'sha256:0c502311a14aaf0038060efa547d896a30d4f604b76c6416061dd0ddb3ce132f'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0189_000-T.markers.yaml, hash: 'sha256:e695b191d2d26fae751ca9856c6e348befa324fa8885dfaedac3d6169cd99a81'}
+  - {seq: 1, role: markers, filename: assets/KR6i0189_001-T.markers.yaml, hash: 'sha256:0add0108cc1186fa8d97d8758a1020d51211669040ce1ba21c908755587a7b0c'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0189_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 798
+  label: 佛說龍施女經
+  type: juan
+  level: 1
+hash: sha256:519640d52308aff3996b0c90ae8fdfedd76dad69f1228c763e213302d58a0561

@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0189/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說龍施女經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T14/T14n0557.xml
+    old_id: T14n0557
+hash: sha256:ace885215b9f324321bca5abfff355e31775fa829c38520d750631fa184d0425
