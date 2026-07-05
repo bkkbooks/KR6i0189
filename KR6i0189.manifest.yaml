@@ -31,9 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0189_000.yaml, hash: 'sha256:ace885215b9f324321bca5abfff355e31775fa829c38520d750631fa184d0425'}
-  - {seq: 1, filename: KR6i0189_001.yaml, hash: 'sha256:5fa85f5cbaf28cf651a16b9aa483d9ab66d3f5a3f8c195f91d0b98e5ea742732'}
+  - {seq: 1, filename: KR6i0189_001.yaml, hash: 'sha256:0c502311a14aaf0038060efa547d896a30d4f604b76c6416061dd0ddb3ce132f'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0189_001.markers.yaml, hash: 'sha256:382cd40ee73437b59e4f925ad05df9c4cc4c775c235a22e9a24526c2690eb297'}
+  - {seq: 0, role: markers, filename: assets/KR6i0189_000.markers.yaml, hash: 'sha256:42aec20a6053047a2093f0ecf565ca6065aaf77c13f3a14d080e4e69d639e2f0'}
+  - {seq: 1, role: markers, filename: assets/KR6i0189_001.markers.yaml, hash: 'sha256:686deff699ff270651324d1af7e48daf89f5271bda653de916f5792a1b41f066'}
 table_of_contents:
 - ref:
     seq: 1
@@ -45,7 +46,4 @@ table_of_contents:
   label: 佛說龍施女經
   type: juan
   level: 1
-hash: sha256:02547813015ae4990ddbc761ea76d3800c6e6b56ef9a3dd9856564bf8a3196bd
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:8890d003409a2d064af3e7c895455bd1b4672dabea84152b16d02b23a05874d6
